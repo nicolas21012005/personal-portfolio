@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nicolás Pinzón</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://use.typekit.net/wce8uvk.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header id="header">
+        <nav class="navbar navbar-expand-lg ps-5 pe-5 pt-4">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#" id="firstName">Nicolás<span> Pinzón</span></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse d-flex justify-content-end" id="navbarSupportedContent">
+                    <ul class="navbar-nav mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Sobre Mi</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Habilidades</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Hobbies</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Estudios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Experiencia</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container-fluid" id="container-info">
+            <div class="lg-6 md-6 sm-12 left">
+                <p class="greet"><span class="hello">Hola <span class="point">.</span></span> <br><span
+                        class="iAmNicolas"><span class="line"></span> Soy
+                        Nicolás</span> <br>
+                    Software Developer</p>
+
+                <div id="buttons">
+                    <button id="talkWithMe"><i class="bi bi-person-lines-fill"></i>Hablemos</button>
+                    <button id="downloadCV"><i class="bi bi-file-earmark-arrow-down"></i>Descargar CV</button>
+                </div>
+                <div id="links">
+                    <a href=""><i class="bi bi-facebook"></i></a>
+                    <a href=""><i class="bi bi-github"></i></a>
+                    <a href=""><i class="bi bi-instagram"></i></a>
+                    <a href=""><i class="bi bi-linkedin"></i></a>
+                </div>
+
+            </div>
+            <div class="lg-6 md-6 sm-12 right">
+                <div id="circulo">
+                    <img src="img/nicolas.png" alt="developer">
+                </div>
+
+            </div>
+        </div>
+
+    </header>
+    <section id="technologies">
+        <a href=""><img src="img/javascript.png" alt=""></a>
+        <a href=""><img src="img/git.png" alt=""></a>
+        <a href=""><img src="img/github.png" alt=""></a>
+        <a href=""><img src="img/mongo.png" alt=""></a>
+        <a href=""><img src="img/sql.png" alt=""></a>
+        <a href=""><img src="img/node.png" alt=""></a>
+        <a href=""><img src="img/php.png" alt=""></a>
+    </section>
+    <section class="habilidades py-5 text-white">
+        <div class="container text-center">
+            <h2 class="titulo-seccion mb-5">Habilidades</h2>
+
+            <div class="row g-4">
+                <!-- UX/UI Design -->
+                <div class="col-md-4">
+                    <div class="card card-skill">
+                        <img src="img/ux_ui.png" alt="UX/UI Design" class="icono-skill mx-auto">
+                        <div class="card-body">
+                            <h5 class="card-title mt-3">UX/UI Design</h5>
+                            <p class="card-text">Diseño interfaces centradas en el usuario usando Figma y prototipado
+                                interactivo.</p>
+                            <a href="#" class="btn btn-danger">Ver diseños →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frontend -->
+                <div class="col-md-4">
+                    <div class="card card-skill">
+                        <img src="img/frontend.png" alt="Frontend" class="icono-skill mx-auto">
+                        <div class="card-body">
+                            <h5 class="card-title mt-3">Frontend</h5>
+                            <p class="card-text">Construyo sitios modernos y responsivos con React.js y TailwindCSS.</p>
+                            <a href="#" class="btn btn-danger">Ver más →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="col-md-4">
+                    <div class="card card-skill">
+                        <img src="img/backend.png" alt="Backend" class="icono-skill mx-auto">
+                        <div class="card-body">
+                            <h5 class="card-title mt-3">Backend</h5>
+                            <p class="card-text">Construcción de sitios escalables con Node.js, Express y conocimientos
+                                sólidos en PHP.</p>
+                            <a href="#" class="btn btn-danger">Ver código →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Base de datos -->
+                <div class="col-md-4">
+                    <div class="card card-skill">
+                        <img src="img/database.png" alt="Base de datos" class="icono-skill mx-auto">
+                        <div class="card-body">
+                            <h5 class="card-title mt-3">Base de datos</h5>
+                            <p class="card-text">Diseño y manejo de bases de datos SQL y NoSQL usando MySQL y MongoDB.
+                            </p>
+                            <a href="#" class="btn btn-danger">Ver más →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Automatización -->
+                <div class="col-md-4">
+                    <div class="card card-skill">
+                        <img src="img/automatizacion.png" alt="Automatización" class="icono-skill mx-auto">
+                        <div class="card-body">
+                            <h5 class="card-title mt-3">Automatización</h5>
+                            <p class="card-text">Implemento la automatización de procesos con JavaScript y Python.</p>
+                            <a href="#" class="btn btn-danger">Ver más →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyectos -->
+                <div class="col-md-4">
+                    <div class="card card-skill">
+                        <img src="img/projects.png" alt="Proyectos" class="icono-skill mx-auto">
+                        <div class="card-body">
+                            <h5 class="card-title mt-3">Proyectos</h5>
+                            <p class="card-text">He desarrollado plataformas y proyectos personales para fortalecer mis
+                                habilidades.</p>
+                            <a href="#" class="btn btn-danger">Ver proyectos →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
