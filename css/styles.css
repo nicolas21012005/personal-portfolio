@@ -182,24 +182,59 @@
 
 #technologies {
     width: 100%;
-    height: auto;
     background-color: var(--gray-color);
+    overflow: hidden;
+    padding: 20px 0;
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
 }
 
-#technologies img {
-    width: 120px;
-    height: auto;
+.tech-slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
 }
+
+.tech-track {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    animation: scroll 25s linear infinite;
+    width: max-content;
+}
+
+.tech-track img {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+    filter: brightness(0) invert(1);
+}
+
+.tech-track img:hover {
+    transform: scale(1.2);
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
 
 .habilidades {
     background-color: #0d0d0d;
     padding: 80px 0;
     color: #fff;
     font-family: 'Exo 2', sans-serif;
-    height: 100vh;
+    height: auto;
 }
 
 .titulo-seccion {
@@ -358,7 +393,7 @@
     background-color: var(--dark-color);
     color: #e0e0e0;
     font-family: 'Exo 2', sans-serif;
-    height: 100vh;
+    height: auto;
 }
 
 .sobre-mi .titulo-seccion-about-me {
@@ -533,19 +568,394 @@ footer {
 /* 5. Desktop */
 
 /* 6. Estilos responsive Tablet */
-@media screen and(min-width:768px) and (max-width:1068px) {}
+@media screen and (min-width:768px) and (max-width:1068px) {
+    #header {
+        padding: 0 30px;
+        min-height: auto;
+    }
 
-/* 7. Estilos responsive SmartPhone */
-@media screen and(min-width:320px) and (max-width:767px) {
-    .texto-sobre-mi {
+    #header .container-fluid {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #header .left,
+    #header .right {
+        width: 100%;
         text-align: center;
+    }
+
+    #header .left {
+        padding-top: 50px;
+    }
+
+    #header .greet {
+        font-size: 35px;
+        text-align: center;
+    }
+
+    #header .iAmNicolas {
+        font-size: 30px;
+        margin-left: 0;
+        padding-left: 0;
+    }
+
+    #header .line::before {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 100%;
+        width: 80px;
+        height: 4px;
+    }
+
+    #header #buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    #header #buttons button {
+        width: 250px;
+        height: 60px;
+        font-size: 18px;
+    }
+
+    #header #links {
+        margin-top: 25px;
+        display: flex;
+        justify-content: center;
+    }
+
+    #header #circulo {
+        width: 280px;
+        height: 280px;
+        border: 25px solid var(--primary-color);
+        margin: 50px auto;
+    }
+
+    #header #circulo img {
+        width: 360px;
+        height: auto;
+        right: 0;
+        position: relative;
+    }
+
+    .tech-track img {
+        width: 70px;
+        gap: 40px;
+    }
+
+    .habilidades {
+        padding: 60px 20px;
+        height: auto;
+    }
+
+    .titulo-seccion {
+        font-size: 2.3rem;
+        margin-bottom: 3rem;
+    }
+
+    .card-skill {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 20px;
+    }
+
+    .icono-skill {
+        margin-right: 0;
+        margin-bottom: 10px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .card-body {
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .estudios {
+        padding: 60px 20px;
+    }
+
+    .titulo-estudio {
+        font-size: 1.2rem;
+    }
+
+    .logo-estudio {
+        width: 80px;
+    }
+
+    .sobre-mi {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    .sobre-mi .titulo-seccion-about-me {
+        font-size: 2rem;
+    }
+
+    .sobre-mi .titulo-seccion-about-me::after {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100px;
+    }
+
+    .texto-sobre-mi p {
+        font-size: 1rem;
+        text-align: center;
+    }
+
+    .foto-sobre-mi {
+        max-width: 300px;
+        margin: 20px auto;
+        display: block;
     }
 
     .iconos {
         justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .experiencia .titulo-seccion {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .experiencia .descripcion {
+        font-size: 0.95rem;
+        padding: 0 20px;
+    }
+
+    .proyecto-card {
+        padding: 15px;
+    }
+
+    .proyecto-card img {
+        height: 140px;
+    }
+
+    footer {
+        padding: 20px;
+        font-size: 0.9rem;
+    }
+}
+
+
+/* 7. Estilos responsive SmartPhone */
+
+@media screen and (min-width:320px) and (max-width:767px) {
+
+    /* === HEADER === */
+    #header {
+        padding: 0 20px;
+        min-height: auto;
+    }
+
+    #header .container-fluid {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #header .left,
+    #header .right {
+        width: 100%;
+    }
+
+    #header .greet {
+        font-size: 28px;
+    }
+
+    #header .iAmNicolas {
+        font-size: 24px;
+        margin: 10px 0;
+        padding: 0;
+    }
+
+    #header .line::before {
+        content: "";
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: 100%;
+        width: 60px;
+        height: 3px;
+        background-color: var(--primary-color);
+    }
+
+    #header #buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    #header #buttons button {
+        width: 220px;
+        height: 50px;
+        font-size: 16px;
+    }
+
+    #header #links {
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    #header #circulo {
+        width: 220px;
+        height: 220px;
+        border: 20px solid var(--primary-color);
+        margin: 40px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #header #circulo img {
+        width: 270px;
+        height: auto;
+        position: relative;
+        right: 0;
+    }
+
+    /* === HABILIDADES === */
+    .habilidades {
+        padding: 50px 15px;
+        height: auto;
+    }
+
+    .titulo-seccion {
+        font-size: 2rem;
+        text-align: center;
+        margin-bottom: 2.5rem;
+    }
+
+    .card-skill {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 15px;
+    }
+
+    .icono-skill {
+        margin: 0 0 10px 0;
+        width: 45px;
+        height: 45px;
+    }
+
+    .card-body {
+        margin-left: 0;
+    }
+
+    .tech-track img {
+        width: 55px;
+    }
+
+    /* === ESTUDIOS === */
+    .estudios {
+        padding: 50px 15px;
+    }
+
+    .titulo-estudio {
+        font-size: 1rem;
+    }
+
+    .logo-estudio {
+        width: 70px;
+    }
+
+    /* === SOBRE MÍ === */
+    .sobre-mi {
+        height: auto;
+        padding: 50px 15px;
+    }
+
+    .sobre-mi .titulo-seccion-about-me {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+
+    .sobre-mi .titulo-seccion-about-me::after {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80px;
+    }
+
+    .texto-sobre-mi p {
+        font-size: 0.95rem;
+        text-align: center;
+        line-height: 1.6;
     }
 
     .foto-sobre-mi {
-        margin-top: 30px;
+        max-width: 250px;
+        margin: 20px auto;
+        display: block;
+        border-radius: 15px;
     }
+
+    .iconos {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /* === EXPERIENCIA === */
+    .experiencia {
+        padding: 50px 15px;
+    }
+
+    .experiencia .titulo-seccion {
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .experiencia .descripcion {
+        font-size: 0.9rem;
+        padding: 0 10px;
+        text-align: center;
+    }
+
+    /* === PROYECTOS === */
+    .proyecto-card {
+        padding: 10px;
+        border-radius: 15px;
+        text-align: center;
+    }
+
+    .proyecto-card img {
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+
+    /* === FOOTER === */
+    footer {
+        padding: 15px;
+        font-size: 0.85rem;
+        text-align: center;
+    }
+}
+
+.texto-sobre-mi {
+    text-align: center;
+}
+
+.iconos {
+    justify-content: center;
+}
+
+.foto-sobre-mi {
+    margin-top: 30px;
 }
